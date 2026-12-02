@@ -9,9 +9,8 @@
 
 `AGENTS.md` はツール非依存の正典で、このファイルはそこに**上乗せする分だけ**を記録する。
 
-- スキルの実体は `.claude/skills/`。`.agents/skills/` はそこへの相対シンボリックリンク
-  で、Codex CLI 側の入口になる。片方だけを編集することはない — 新しいスキルを追加
-  したら両方に手を入れる（手順は `authoring-skills` skill を参照）。
+- スキルの実体は `.claude/skills/`。`.agents/skills/` はそこへの相対シンボリックリンク。
+  片方だけを編集することはない — 新しいスキルを追加したら両方に手を入れる（手順は `authoring-skills` skill を参照）。
 - `.claude/agents/` のサブエージェントと `.claude/commands/` のコマンドは Claude Code
   専用で、`.agents/` 側にはミラーしない。サブエージェントの使い分けは下の
   「サブエージェント」。

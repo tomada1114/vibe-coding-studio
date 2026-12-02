@@ -20,8 +20,7 @@ description: >
 ## 単一の情報源
 
 スキルは `.claude/skills/<name>/SKILL.md` に実体を置く。`.agents/skills/<name>` は
-そこへの相対シンボリックリンク（`../../.claude/skills/<name>`）で、Codex CLI がスキルを
-見つける入口になる。**片方だけを編集することはない** — 実体は常に `.claude/skills/` 側で、
+そこへの相対シンボリックリンク（`../../.claude/skills/<name>`）。**片方だけを編集することはない** — 実体は常に `.claude/skills/` 側で、
 `.agents/skills/` はリンクを張るだけ。新しいスキルを追加したら:
 
 ```bash
@@ -37,7 +36,7 @@ ln -sfn "../../.claude/skills/<name>" ".agents/skills/<name>"
 
 - `name`: ディレクトリ名と完全に一致させる。
 - `description`: 折り畳みブロックスカラー（`>` または `|`）で書く。素のスカラー行に
-  `": "` が含まれると Codex CLI 側のパーサが壊れることがあるため、必ずブロックスカラーにする。
+  `": "` が含まれると YAML パーサが壊れることがあるため、必ずブロックスカラーにする。
   内容は「何を扱うスキルか」+ 発火条件を示す `Use when ...` の一文。既存スキルの
   `description` を見本にする。
 
