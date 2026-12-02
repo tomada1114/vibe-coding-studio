@@ -67,7 +67,7 @@ description: >
   自動検査していない）。
 - Core Web Vitals（LCP/CLS/INP）の実測。
 - ローカルのコミットそのもの。pre-commit フックは現状無く、`npm run check:all` を実行
-  するかは各作者（人間 / Claude Code / Codex）の裁量に委ねられている。lefthook 導入は
+  するかは各作者（人間 / Claude Code）の裁量に委ねられている。lefthook 導入は
   Issue #86 で検討中。
 
 ## `dependency-review.yml` / `security-audit.yml`

@@ -1,6 +1,6 @@
 # AGENTS.md
 
-このリポジトリでコードを扱う AI コーディングエージェント（Claude Code / Codex CLI）向けの共通ガイド。
+このリポジトリでコードを扱う AI コーディングエージェント（Claude Code）向けの共通ガイド。
 Claude Code は `CLAUDE.md` 経由でこのファイルを読み込む。
 
 このガイドは3層のうちの1つ。**設定ファイル**（`jest.config.js`・`eslint.config.mjs`・
@@ -51,8 +51,7 @@ Claude Code は `CLAUDE.md` 経由でこのファイルを読み込む。
 ## スキル
 
 `.claude/skills/` 配下のスキルは、ある種類の変更に手を付けた**あとで**要る手順と判断を持つ。
-実体は `.claude/skills/` にあり、`.agents/skills/` はそこへのシンボリックリンクで Codex CLI の
-入口になる。スキルの書き方・境界宣言の書式・新しいスキルを起こす基準は `authoring-skills` が
+実体は `.claude/skills/` にあり、`.agents/skills/` はそこへのシンボリックリンク。スキルの書き方・境界宣言の書式・新しいスキルを起こす基準は `authoring-skills` が
 単一の情報源。
 
 | スキル | 読むとき |
